@@ -5,5 +5,5 @@
 
 ## 목록
 [01. Use case](https://github.com/f-lab-edu/real-time-delivery-market/wiki/01.-Use-Case)
-   
+[02. Cloud-Server-Setting](https://github.com/f-lab-edu/real-time-delivery-market/wiki/02.-Cloud-Server-Setting)
 
